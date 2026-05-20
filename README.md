@@ -1,2 +1,0 @@
-# Noksvgoat
-W papi
